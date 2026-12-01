@@ -1,0 +1,218 @@
+
+/* =========================================
+ARENA PRO SPORTS
+Estilização principal do site
+   ========================================= */
+
+/* Configurações gerais da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e8f5ff;
+    color: #121212;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #0B2545;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Título principal */
+h1 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Subtítulos */
+h2 {
+    color: #1976D2;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #0B2545;
+    margin-bottom: 10px;
+}
+
+/* Navegação */
+nav {
+    background-color: #1976D2;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Links do menu */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* Efeito ao passar o mouse */
+nav a:hover {
+    color: #B3E5FC;
+    text-decoration: underline;
+}
+
+/* Conteúdo principal */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* Seções */
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #D6E4F0;
+}
+
+/* Parágrafos */
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Imagens */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Listas */
+ul, ol {
+    margin: 15px 30px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    background-color: white;
+}
+
+th {
+    background-color: #0B2545;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid #D6E4F0;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Linhas alternadas da tabela */
+tr:nth-child(even) {
+    background-color: #EAF4FC;
+}
+
+/* Links gerais */
+a {
+    color: #1976D2;
+}
+
+/* Botões */
+button {
+    background-color: #1976D2;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Efeito dos botões */
+button:hover {
+    background-color: #0B2545;
+}
+
+/* Rodapé */
+footer {
+    background-color: #0B2545;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* Classes para destaques */
+.destaque {
+    background-color: #EAF4FC;
+    padding: 20px;
+    border-left: 5px solid #1976D2;
+    margin-bottom: 20px;
+}
+
+/* ID para conteúdo principal */
+#principal {
+    width: 90%;
+    margin: auto;
+}
+
+/* ID para rodapé */
+#rodape {
+    background-color: #0B2545;
+    color: white;
+}
+
+/* Responsividade para celulares */
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
